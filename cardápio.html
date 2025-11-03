@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casa Rosa Café - Cardápio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #fce4ec, #f8bbd0);
+      color: #4d2c2c;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      background: linear-gradient(90deg, #d64c7f, #e91e63);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2.8rem;
+      color: white;
+      cursor: pointer;
+      user-select: none;
+      letter-spacing: 1.5px;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+    .logo:hover {
+      transform: scale(1.1);
+    }
+
+    .menu {
+      list-style: none;
+      display: flex;
+      gap: 35px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+      font-size: 1rem;
+      position: relative;
+      padding: 5px 0;
+      transition: color 0.3s ease;
+    }
+    .menu a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 3px;
+      bottom: 0;
+      left: 0;
+      background: white;
+      transition: width 0.3s ease;
+      border-radius: 3px;
+    }
+    .menu a:hover {
+      color: #ffd1dc;
+    }
+    .menu a:hover::after {
+      width: 100%;
+    }
+
+    main.container {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    section.cardapio {
+      background: white;
+      padding: 40px 50px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(214, 76, 127, 0.3);
+      border-left: 15px solid #d64c7f;
+    }
+
+    section.cardapio h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 3rem;
+      color: #4d2c2c;
+      margin-bottom: 10px;
+    }
+
+    section.cardapio h2 {
+      font-weight: 600;
+      font-size: 1.8rem;
+      color: #d64c7f;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+    }
+
+    .bebidas-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .bebida {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid #f8bbd0;
+      padding-bottom: 12px;
+    }
+
+    .bebida:last-child {
+      border-bottom: none;
+    }
+
+    .bebida-info {
+      flex: 1;
+    }
+
+    .bebida-info h3 {
+      color: #a32e4f;
+      font-size: 1.2rem;
+      margin-bottom: 4px;
+    }
+
+    .bebida-info p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    .bebida-detalhes {
+      text-align: right;
+      min-width: 110px;
+    }
+
+    .tamanho {
+      color: #d64c7f;
+      font-weight: 600;
+    }
+
+    .preco {
+      font-weight: 700;
+      color: #a32e4f;
+    }
+
+    footer {
+      width: 100%;
+      background: linear-gradient(90deg, #d64c7f, #e91e63);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      margin-top: 50px;
+      box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    @media (max-width: 768px) {
+      section.cardapio {
+        padding: 30px 25px;
+        border-left: none;
+        border-top: 10px solid #d64c7f;
+      }
+
+      .bebida {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .bebida-detalhes {
+        text-align: left;
+        margin-top: 5px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">Casa Rosa Café</div>
+      <ul class="menu">
+        <li><a href="index.html">Sobre</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="localizacao.html">Localização</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cardapio">
+      <h1>Cardápio</h1>
+      <h2>Bebidas Quentes</h2>
+
+      <div class="bebidas-lista">
+        <div class="bebida"><div class="bebida-info"><h3>Café Filtrado / Coado</h3><p>Cafezinho do dia a dia.</p></div><div class="bebida-detalhes"><p class="tamanho">200ml</p><p class="preco">R$ 3,00</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Expresso</h3><p>Bebida encorpada e aromática, com uma camada de crema na superfície.</p></div><div class="bebida-detalhes"><p class="tamanho">50ml</p><p class="preco">R$ 5,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Expresso Duplo</h3><p>Dois expressos.</p></div><div class="bebida-detalhes"><p class="tamanho">100ml</p><p class="preco">R$ 7,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Macchiato</h3><p>Um expresso com uma colher de leite vaporizado por cima.</p></div><div class="bebida-detalhes"><p class="tamanho">50ml</p><p class="preco">R$ 6,50</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Café com Leite</h3><p>Café coado com 150ml de leite quente.</p></div><div class="bebida-detalhes"><p class="tamanho">200ml</p><p class="preco">R$ 9,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Italiano</h3><p>Um expresso, leite vaporizado e espuma do leite.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 13,90</p></div></div>
+
+        <!-- Novos Cappuccinos -->
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Tradicional</h3><p>Bebida doce e cremosa, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 10,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Nutella</h3><p>Bebida doce e cremosa, com Nutella na borda, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Doce de Leite</h3><p>Bebida doce e cremosa, com doce de leite na borda, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Pistache</h3><p>Bebida doce e cremosa, com pistache na borda, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Ovomaltine</h3><p>Bebida doce e cremosa, com Ovomaltine na borda, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino Galak Negresco</h3><p>Bebida doce e cremosa, com Galak e Negresco na borda, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,50</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Cappuccino KitKat</h3><p>Bebida doce e cremosa, com Kit Kat na borda, servida quente.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,50</p></div></div>
+
+        <!-- Mocha e outros -->
+        <div class="bebida"><div class="bebida-info"><h3>Mocha Tradicional</h3><p>Um expresso, leite vaporizado e espuma do leite.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 15,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Mocha Sabores</h3><p>(Consultar disponíveis) Base do sabor escolhido, um expresso e leite vaporizado.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 19,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Chocolate Quente</h3><p>Melhor chocolate da vida. Super cremoso.</p></div><div class="bebida-detalhes"><p class="tamanho">240ml</p><p class="preco">R$ 14,90</p></div></div>
+        <div class="bebida"><div class="bebida-info"><h3>Chai Tea Quente</h3><p>Chá de maçã com canela.</p></div><div class="bebida-detalhes"><p class="tamanho">200ml</p><p class="preco">R$ 10,90</p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Casa Rosa Café. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
